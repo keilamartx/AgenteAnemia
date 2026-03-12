@@ -29,13 +29,13 @@ Crear Entorno Virtual: Abre la carpeta del proyecto en tu terminal y crea un ent
 
 3. **Activar Entorno**
 Una vez creado el entorno, actívalo:
+   ```bash
    En Windows: venv\Scripts\activate.bat
    En Mac/Linux: source venv/bin/activate
 
-4. **Clonar el proyecto e instalar dependencias:**
+5. **Clonar el proyecto e instalar dependencias:**
    ```bash
    pip install -r requirements.txt
-
 
 ## ⚙️ Configuración
 
@@ -44,9 +44,9 @@ Sigue estos pasos para configurar el entorno y ejecutar el agente inteligente en
 ### 1. Configurar Variables de Entorno
 LLena el archivo `.env` en la raíz del proyecto para gestionar las credenciales de envío de correo:
 
-```bash
-EMAIL_USER=tu_correo@gmail.com
-EMAIL_PASS=tu_contraseña_de_aplicacion
+`EMAIL_USER=tu_correo@gmail.com`
+
+`EMAIL_PASS=tu_contraseña_de_aplicacion`
 
 Nota: La contraseña debe ser una "Contraseña de Aplicación" generada desde la configuración de seguridad de tu cuenta de Google.
 
@@ -80,12 +80,19 @@ URL: http://127.0.0.1:5000
 Es indispensable contar con las siguientes librerías instaladas para garantizar la compatibilidad entre la ANN y el procesamiento de lenguaje natural:
 
 flask>=3.0.0
+
 requests>=2.31.0
+
 python-dotenv>=1.0.0
+
 tensorflow>=2.15.0
+
 pandas>=2.1.0
+
 numpy>=1.26.0
+
 scikit-learn>=1.3.0
+
 joblib>=1.3.0
 
 ---
