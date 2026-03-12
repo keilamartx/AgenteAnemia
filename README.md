@@ -44,7 +44,7 @@ Sigue estos pasos para configurar el entorno y ejecutar el agente inteligente en
 ### 1. Configurar Variables de Entorno
 LLena el archivo `.env` en la raíz del proyecto para gestionar las credenciales de envío de correo:
 
-```plaintext
+```bash
 EMAIL_USER=tu_correo@gmail.com
 EMAIL_PASS=tu_contraseña_de_aplicacion
 
